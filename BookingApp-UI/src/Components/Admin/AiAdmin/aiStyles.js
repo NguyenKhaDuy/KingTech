@@ -1,0 +1,70 @@
+export const styles = {
+    page: { padding: '24px', width: '100%', maxWidth: 1440, margin: '0 auto', color: '#1e293b' },
+    header: { display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: 16, flexWrap: 'wrap' },
+    muted: { color: '#64748b', fontSize: 13, margin: '6px 0', overflowWrap: 'anywhere' },
+    cards: {
+        display: 'grid',
+        gridTemplateColumns: 'repeat(auto-fit,minmax(min(100%,210px),1fr))',
+        gap: 16,
+        margin: '24px 0',
+    },
+    card: {
+        background: '#fff',
+        border: '1px solid #e2e8f0',
+        borderRadius: 16,
+        padding: 20,
+        boxShadow: '0 2px 6px #0f172a06',
+    },
+    panel: {
+        background: '#fff',
+        border: '1px solid #e2e8f0',
+        borderRadius: 16,
+        padding: 20,
+        boxShadow: '0 2px 6px #0f172a06',
+    },
+    input: {
+        boxSizing: 'border-box',
+        width: '100%',
+        padding: 12,
+        border: '1px solid #cbd5e1',
+        borderRadius: 10,
+        fontFamily: 'inherit',
+        fontSize: 14,
+        background: '#fff',
+        color: '#1e293b',
+    },
+    overlay: {
+        position: 'fixed',
+        inset: 0,
+        background: 'rgba(15, 23, 42, 0.35)',
+        backdropFilter: 'blur(5px)',
+        WebkitBackdropFilter: 'blur(5px)',
+        display: 'flex',
+        justifyContent: 'center',
+        alignItems: 'center',
+        padding: 16,
+        zIndex: 1000,
+    },
+    modal: {
+        background: 'white',
+        borderRadius: 20,
+        padding: 24,
+        width: 'min(100%,680px)',
+        maxHeight: '90vh',
+        overflowY: 'auto',
+        display: 'flex',
+        flexDirection: 'column',
+        gap: 16,
+        boxShadow: '0 24px 80px #0f172a33',
+    },
+    field: { display: 'flex', flexDirection: 'column', gap: 8, fontSize: 14, fontWeight: 500 },
+};
+export const ui = {
+    primary:
+        'inline-flex shrink-0 items-center justify-center gap-2 rounded-xl bg-orange-500 px-4 py-2.5 text-sm font-semibold text-white transition hover:bg-orange-600 disabled:cursor-not-allowed disabled:opacity-50',
+    secondary:
+        'inline-flex shrink-0 items-center justify-center gap-2 rounded-xl border border-slate-200 bg-white px-4 py-2.5 text-sm font-medium text-slate-600 transition hover:border-orange-300 hover:text-orange-600 disabled:opacity-50',
+    input: 'w-full rounded-xl border border-slate-200 bg-white px-3.5 py-3 text-sm text-slate-800 outline-none transition focus:border-orange-400 focus:ring-2 focus:ring-orange-100 disabled:bg-slate-100',
+    icon: 'inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-lg border border-slate-200 text-slate-500 transition hover:bg-orange-50 hover:text-orange-600 disabled:opacity-50',
+};
+export const labels = { intents: 'Intent', examples: 'Câu hỏi mẫu', knowledge: 'Kiến thức', test: 'Kiểm thử' };

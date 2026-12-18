@@ -1,0 +1,65 @@
+{
+  "expo": {
+    "name": "KingTech",
+    "slug": "KingTech",
+    "owner": "duy94nguyen",
+    "scheme": "kingtech",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/logo.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/logo.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.app.KingTech",
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false
+      }
+    },
+    "android": {
+      "package": "com.app.KingTech",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/logo.png",
+        "backgroundColor": "#ffffff"
+      },
+      "edgeToEdgeEnabled": true,
+      "intentFilters": [
+        {
+          "action": "VIEW",
+          "autoVerify": false,
+          "data": [
+            {
+              "scheme": "kingtech",
+              "host": "payment-debt",
+              "pathPrefix": "/"
+            }
+          ],
+          "category": ["BROWSABLE", "DEFAULT"]
+        }
+      ]
+    },
+    "web": {
+      "favicon": "./assets/logo.png"
+    },
+    "plugins": [
+      "expo-web-browser",
+      "@react-native-google-signin/google-signin",
+      "expo-status-bar",
+      "expo-font"
+    ],
+    "notification": {
+      "icon": "./assets/notification_icon.png",
+      "color": "#ffffff"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "ea3c15ed-6aba-443e-9f77-d95cf5ea0141"
+      }
+    }
+  }
+}
